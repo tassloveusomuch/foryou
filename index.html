@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Murtaza ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        font-family: Arial, sans-serif;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        width: 320px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        font-size: 22px;
+        color: #e63946;
+    }
+
+    p {
+        font-size: 16px;
+        color: #333;
+        min-height: 80px;
+        margin: 15px 0;
+    }
+
+    button {
+        background: #e63946;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #c1121f;
+    }
+
+    .small {
+        font-size: 12px;
+        color: #777;
+        margin-top: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Hey Murtaza ❤️</h1>
+
+    <p id="text">Tap a button below… I made this for you 🥺</p>
+
+    <button onclick="msg1()">Are you mad?</button>
+    <button onclick="msg2()">I miss you</button>
+    <button onclick="msg3()">Can we be okay?</button>
+
+    <p class="small">just tap it… don’t ignore me 😔</p>
+</div>
+
+<script>
+function msg1() {
+    document.getElementById("text").innerHTML =
+    "If you're mad, it's okay… but I still care about you ❤️";
+}
+
+function msg2() {
+    document.getElementById("text").innerHTML =
+    "I really miss you, Murtaza 🥺💖";
+}
+
+function msg3() {
+    document.getElementById("text").innerHTML =
+    "Can we please be okay again? I don’t like this distance between us 🤍" +
+    "<br><br><b>…Just kidding 😏</b><br>" +
+    "I don’t actually miss you. I was just testing this code to see if it works 😂" +
+    "<br>Werkk 😛 *sticks tongue out*";
+}
+</script>
+
+</body>
+</html>
